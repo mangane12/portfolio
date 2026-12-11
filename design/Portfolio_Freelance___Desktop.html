@@ -1,0 +1,591 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abdoulaye Mangane — Développeur Full-Stack Freelance</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3b2a7d0a57d8800d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#973319',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B84A2E',
+        'light-on-primary-container': '#FFECE8',
+        'light-secondary': '#2D6953',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B1F0D4',
+        'light-on-secondary-container': '#336F59',
+        'light-tertiary': '#005E6E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00788D',
+        'light-on-tertiary-container': '#D8F6FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F6',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FBF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#EAE8E5',
+        'light-surface-container-highest': '#E4E2DF',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#FBDCD4',
+        'light-on-surface-variant': '#57423D',
+        'light-outline': '#8B716B',
+        'light-outline-variant': '#DEC0B9',
+        'light-inverse-surface': '#30312F',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#FFB4A2',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB4A2',
+        'dark-on-primary': '#611200',
+        'dark-primary-container': '#B84A2E',
+        'dark-on-primary-container': '#FFECE8',
+        'dark-secondary': '#96D3B8',
+        'dark-on-secondary': '#003828',
+        'dark-secondary-container': '#0F513C',
+        'dark-on-secondary-container': '#85C2A7',
+        'dark-tertiary': '#7CD3EA',
+        'dark-on-tertiary': '#003640',
+        'dark-tertiary-container': '#00788D',
+        'dark-on-tertiary-container': '#D8F6FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DF',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393938',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DF',
+        'dark-surface-variant': '#57423D',
+        'dark-on-surface-variant': '#DEC0B9',
+        'dark-outline': '#A68B84',
+        'dark-outline-variant': '#57423D',
+        'dark-inverse-surface': '#E4E2DF',
+        'dark-inverse-on-surface': '#30312F',
+        'dark-inverse-primary': '#A43C21',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bricolage Grotesque"', 'sans-serif'],
+        'headline': ['"Bricolage Grotesque"', 'sans-serif'],
+        'title': ['"Bricolage Grotesque"', 'sans-serif'],
+        'body': ['"Work Sans"', 'sans-serif'],
+        'label': ['"JetBrains Mono"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Work+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-xl py-4 flex items-center justify-between gap-gutter-lg">
+        <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded">
+          <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Abdoulaye Mangane</span>
+          <span class="font-mono text-label-sm text-light-on-surface-variant px-2 py-0.5 rounded bg-light-surface-container-low border border-light-outline-variant" data-design-text-token="label-sm">Dakar · Full-Stack</span>
+        </a>
+
+        <nav aria-label="Navigation principale" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#projets" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Projets</a>
+          <a href="#services" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Services</a>
+          <a href="#parcours" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Parcours</a>
+          <a href="#contact" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <!-- COMPONENT: button-primary -->
+        <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="shrink-0 whitespace-nowrap inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span data-design-text-token="label-lg">Démarrer un projet</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+      <!-- Hero Section (Centré typographique avec badge disponibilité et 2 CTA) -->
+      <section class="max-w-6xl mx-auto px-gutter-xl pt-section-lg pb-section-lg border-b border-light-outline-variant">
+        <div class="max-w-3xl mx-auto flex flex-col items-center text-center gap-gutter-lg">
+          <!-- COMPONENT: chip-status -->
+          <span data-component-id="chip-status" data-component-type="chip" data-component-variant="assist" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+            <span class="w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+            <span data-design-text-token="label-sm">Disponible pour missions freelance · Réponse sous 48 h</span>
+          </span>
+
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface text-balance">Des applications web fiables, de l&#39;API jusqu&#39;à l&#39;interface.</h1>
+
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">Je suis Abdoulaye Mangane, développeur Full-Stack spécialisé en Spring Boot, Next.js et Angular. Fort de deux ans d&#39;expérience produit au sein du Groupe Sonatel, j&#39;accompagne entreprises et fondateurs de la maquette Figma à la mise en production Docker.</p>
+
+          <div class="flex flex-wrap items-center justify-center gap-gutter-md pt-2">
+            <!-- COMPONENT: button-with-icon -->
+            <a href="#contact" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+              <span data-design-text-token="label-lg">Démarrer un projet</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#projets" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">Explorer les projets</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Vitrine Projets en Grille Bento -->
+      <section id="projets" class="max-w-6xl mx-auto px-gutter-xl py-section-lg border-b border-light-outline-variant">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-lg mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Réalisations choisies</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">Projets livrés en environnement industriel et laboratoire d&#39;innovation. Ouvrez les détails techniques pour consulter l&#39;architecture.</p>
+          </div>
+
+          <!-- Filtres interactifs -->
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filtrer les projets">
+            <button type="button" data-filter="all" aria-pressed="true" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" class="filter-chip inline-flex items-center px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">Tous</span>
+            </button>
+            <button type="button" data-filter="fullstack" aria-pressed="false" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" class="filter-chip inline-flex items-center px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm hover:border-light-primary transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">Full-Stack</span>
+            </button>
+            <button type="button" data-filter="api" aria-pressed="false" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" class="filter-chip inline-flex items-center px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm hover:border-light-primary transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">API &amp; Microservices</span>
+            </button>
+            <button type="button" data-filter="design" aria-pressed="false" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" class="filter-chip inline-flex items-center px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm hover:border-light-primary transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">UX / Figma</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Bento Grid (12 colonnes) -->
+        <div class="grid grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Projet 1 (Featured 8 cols): KOORI ILAB Sonatel -->
+          <article data-category="fullstack design" data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="project-card col-span-12 lg:col-span-8 flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-center">
+              <div class="md:col-span-7 flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">ILAB SONATEL · 6 MOIS</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-light-on-surface text-balance" data-design-text-token="headline-md">Application KOORI — Laboratoire d&#39;Innovation</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Conception des maquettes UX/UI sur Figma et développement complet de la plateforme web avec Node.js, Angular et conteneurisation Docker.</p>
+                <div class="flex flex-wrap gap-gutter-sm">
+                  <span class="px-2.5 py-1 rounded bg-light-surface-container font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">Node.js</span>
+                  <span class="px-2.5 py-1 rounded bg-light-surface-container font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">Angular</span>
+                  <span class="px-2.5 py-1 rounded bg-light-surface-container font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">Docker</span>
+                  <span class="px-2.5 py-1 rounded bg-light-surface-container font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">Figma</span>
+                </div>
+              </div>
+              <div class="md:col-span-5">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCmLwGmx48fcIa-vJ-Ei0pqwL48rA6DjpWKJygNCt9_drhEhHVqcO-ShRouZmqYkVhZpUzD7xnQv3PDEnqn0KwXzPBTkG0MSMdb31yCUcMKq4qagYgypZH5uY9N8QL-2QylHTPfBqRZzjkVwNznGr9DBBCJt44NRryCgzxgMeqoUHvyO4X1gvh306KPuti3Nnt0aFuJ7Sz0Iu5STyaLMuISRcau_otPyFTM7AayamCMObyRlKzfZK8YXcfC" alt="Aperçu de l&#39;interface web de la plateforme KOORI" class="w-full h-48 object-cover rounded border border-light-outline-variant" data-stitch-original-src="58d856c42c2cf665===../../images/project_koori_ui.jpg">
+              </div>
+            </div>
+
+            <details class="border-t border-light-outline-variant pt-4 group">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-label text-label-lg text-light-primary">
+                <span data-design-text-token="label-lg">Détails techniques &amp; architecture</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-3 font-body text-body-md text-light-on-surface-variant text-pretty">
+                Architecture API REST sous Node.js, interface modulaire Angular prototypée en amont sur Figma avec les équipes ILAB, et déploiement reproductible via Docker.
+              </div>
+            </details>
+          </article>
+
+          <!-- Bento Portrait / Profil Rapide (4 cols) -->
+          <aside class="col-span-12 lg:col-span-4 flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-light-surface-container-low border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUe-8oFTOISyYzdscwN0tkqG_dGSzhwAF4XRyLHFr-ZYMX1mLGmvd9ZNhopm_zuYDVgLZ0iZl8HQGFFV7zAcwHa-zOv_NtjdcrwMOCwIp4myRVAskyc5cS2jDOR-HK6OD2EII63QlsmE3oj837jhss8Rcc0OugtNnbhQPS33gCjklWLycg_7bX38ATPaavpODW9WrZseZcVt0g2S8RHdhrzW12AjAAuzD7gHn035Pyhk2_2ZIahuu54P0qgQ" alt="Portrait d&#39;Abdoulaye Mangane, développeur Full-Stack à Dakar" class="w-full h-56 object-cover rounded border border-light-outline-variant" data-stitch-original-src="3fe6fd648efd8a5e===../../images/developer_portrait.jpg">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Un interlocuteur unique</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Du prototypage Figma à l&#39;architecture microservices, vous travaillez directement avec la personne qui conçoit et déploie votre produit.</p>
+            </div>
+            <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+              <span class="font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">FR · EN · WO</span>
+              <span class="font-mono text-label-sm text-light-secondary" data-design-text-token="label-sm">Dakar / Remote</span>
+            </div>
+          </aside>
+
+          <!-- Projet 2 (6 cols): Portail Web & Microservices Sonatel -->
+          <article data-category="fullstack api" data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="project-card col-span-12 md:col-span-6 flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">GROUPE SONATEL · 2 ANS</span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">08/2023 – 08/2025</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Applications Web &amp; Microservices</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Développement et maintenance d&#39;applications web critiques avec Spring Boot et Next.js en collaboration Agile/Scrum avec les équipes backend et design.</p>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span class="px-2.5 py-1 rounded bg-light-surface-container font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">Spring Boot</span>
+                <span class="px-2.5 py-1 rounded bg-light-surface-container font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">Next.js</span>
+                <span class="px-2.5 py-1 rounded bg-light-surface-container font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">GitHub Actions</span>
+                <span class="px-2.5 py-1 rounded bg-light-surface-container font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">Tests unitaires</span>
+              </div>
+            </div>
+
+            <details class="border-t border-light-outline-variant pt-4">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-label text-label-lg text-light-primary">
+                <span data-design-text-token="label-lg">Détails techniques &amp; architecture</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-3 font-body text-body-md text-light-on-surface-variant text-pretty">
+                Services RESTful Java Spring Boot couverts par des tests unitaires, intégration continue GitHub Actions et optimisation des performances front-end Next.js.
+              </div>
+            </details>
+          </article>
+
+          <!-- Projet 3 (6 cols): Gestion d'IPM Ridwan Groupe -->
+          <article data-category="fullstack api design" data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="project-card col-span-12 md:col-span-6 flex flex-col justify-between gap-gutter-md p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">RIDWAN GROUPE · 3 MOIS</span>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">04/2023 – 06/2023</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Plateforme de gestion d&#39;IPM</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Conception graphique sur Figma et développement d&#39;une application métier de gestion d&#39;Institution de Prévoyance Maladie en Java Spring Boot et Angular.</p>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span class="px-2.5 py-1 rounded bg-light-surface-container font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">Java Spring Boot</span>
+                <span class="px-2.5 py-1 rounded bg-light-surface-container font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">Angular</span>
+                <span class="px-2.5 py-1 rounded bg-light-surface-container font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">Figma</span>
+              </div>
+            </div>
+
+            <details class="border-t border-light-outline-variant pt-4">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-label text-label-lg text-light-primary">
+                <span data-design-text-token="label-lg">Détails techniques &amp; architecture</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="pt-3 font-body text-body-md text-light-on-surface-variant text-pretty">
+                Modélisation de la base de données métier, exposition d&#39;API REST sécurisées sous Spring Boot et interface de suivi Angular conçue sur Figma.
+              </div>
+            </details>
+          </article>
+        </div>
+      </section>
+
+      <!-- Offre Freelance -->
+      <section id="services" class="max-w-6xl mx-auto px-gutter-xl py-section-lg border-b border-light-outline-variant">
+        <div class="grid grid-cols-12 gap-gutter-xl items-start">
+          <div class="col-span-12 lg:col-span-4 flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Formats de collaboration</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Des interventions cadrées avec livrables clairs, code testé et documentation technique à chaque jalon.</p>
+          </div>
+
+          <div class="col-span-12 lg:col-span-8 flex flex-col gap-gutter-md">
+            <!-- Offre 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant">
+              <div class="flex flex-col gap-1 max-w-lg">
+                <div class="flex items-center gap-gutter-sm">
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Application Web &amp; MVP Full-Stack</h3>
+                  <span class="font-mono text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">3 – 6 semaines</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">De la maquette Figma à l&#39;application Next.js ou Angular connectée à une API Spring Boot ou Node.js prête pour la production.</p>
+              </div>
+              <a href="#contact" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:text-light-primary-container shrink-0">
+                <span data-design-text-token="label-lg">Cadrer un MVP</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+
+            <!-- Offre 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant">
+              <div class="flex flex-col gap-1 max-w-lg">
+                <div class="flex items-center gap-gutter-sm">
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Architecture Backend, API &amp; CI/CD</h3>
+                  <span class="font-mono text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">2 – 4 semaines</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Conception d&#39;API RESTful, microservices Spring Boot, tests unitaires, conteneurisation Docker et pipelines GitHub Actions.</p>
+              </div>
+              <a href="#contact" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:text-light-primary-container shrink-0">
+                <span data-design-text-token="label-lg">Auditer mon API</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+
+            <!-- Offre 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant">
+              <div class="flex flex-col gap-1 max-w-lg">
+                <div class="flex items-center gap-gutter-sm">
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Prototypage Figma &amp; Intégration UI</h3>
+                  <span class="font-mono text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">1 – 2 semaines</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Prototypage rapide sur Figma selon les principes UX/UI et intégration front-end réactive sur Next.js ou Angular.</p>
+              </div>
+              <a href="#contact" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:text-light-primary-container shrink-0">
+                <span data-design-text-token="label-lg">Planifier une refonte</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Parcours & Formations -->
+      <section id="parcours" class="max-w-6xl mx-auto px-gutter-xl py-section-lg border-b border-light-outline-variant">
+        <div class="grid grid-cols-12 gap-gutter-xl">
+          <div class="col-span-12 lg:col-span-6 flex flex-col gap-gutter-lg">
+            <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Expériences</h2>
+            <div class="flex flex-col divide-y divide-light-outline-variant border-y border-light-outline-variant">
+              <div class="py-4 flex items-center justify-between gap-4">
+                <div class="flex flex-col gap-1">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Développeur Full-Stack — Groupe Sonatel</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Spring Boot · Next.js · Agile/Scrum · Dakar (CDD)</span>
+                </div>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">2023 – 2025</span>
+              </div>
+              <div class="py-4 flex items-center justify-between gap-4">
+                <div class="flex flex-col gap-1">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Développeur Full-Stack — Ridwan Groupe</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Java Spring Boot · Angular · Figma · Dakar</span>
+                </div>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">04 – 06/2023</span>
+              </div>
+              <div class="py-4 flex items-center justify-between gap-4">
+                <div class="flex flex-col gap-1">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Développeur Full-Stack — Sonatel ILAB</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Node.js · Angular · Docker · Projet KOORI</span>
+                </div>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">2022 – 2023</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-span-12 lg:col-span-6 flex flex-col gap-gutter-lg">
+            <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Formations</h2>
+            <div class="flex flex-col divide-y divide-light-outline-variant border-y border-light-outline-variant">
+              <div class="py-4 flex items-center justify-between gap-4">
+                <div class="flex flex-col gap-1">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Certificat Développement Java-Angular</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">UN-CHK (ex UVS) · Dakar</span>
+                </div>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">2023 – 2024</span>
+              </div>
+              <div class="py-4 flex items-center justify-between gap-4">
+                <div class="flex flex-col gap-1">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Certificat Développement Web et Mobile</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Sonatel Academy · Dakar</span>
+                </div>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">2021 – 2022</span>
+              </div>
+              <div class="py-4 flex items-center justify-between gap-4">
+                <div class="flex flex-col gap-1">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Licence 3 Physique Chimie</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Université Cheikh Anta Diop (UCAD) · Dakar</span>
+                </div>
+                <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">2018</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Formulaire de Briefing Client -->
+      <section id="contact" class="max-w-6xl mx-auto px-gutter-xl py-section-lg">
+        <div class="grid grid-cols-12 gap-gutter-xl items-start">
+          <div class="col-span-12 lg:col-span-5 flex flex-col gap-gutter-lg">
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Parlons de votre prochain produit</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Partagez votre contexte en deux minutes. Je vous réponds avec une première proposition d&#39;architecture et un créneau d&#39;échange.</p>
+
+            <div class="flex flex-col gap-gutter-md p-gutter-lg rounded bg-light-surface-container-low border border-light-outline-variant">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">mail</span>
+                <a href="mailto:abmangane12@gmail.com" class="font-mono text-mono-md text-light-on-surface hover:text-light-primary" data-design-text-token="mono-md">abmangane12@gmail.com</a>
+              </div>
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">call</span>
+                <a href="tel:+221770416944" class="font-mono text-mono-md text-light-on-surface tabular-nums hover:text-light-primary" data-design-text-token="mono-md">+221 77 041 69 44</a>
+              </div>
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">location_on</span>
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Dakar, Sénégal · Missions à distance</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-span-12 lg:col-span-7 p-gutter-xl rounded bg-light-surface-container-lowest border border-light-outline-variant">
+            <form id="brief-form" class="flex flex-col gap-gutter-lg">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <!-- COMPONENT: input-field-text -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                  <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Nom ou entreprise</span>
+                  <input type="text" required placeholder="Ex. : Studio Teranga" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+
+                <!-- COMPONENT: input-field-icon -->
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+                  <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Adresse e-mail</span>
+                  <div class="relative flex items-center">
+                    <span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 pointer-events-none">mail</span>
+                    <input type="email" required placeholder="nom@entreprise.com" inputmode="email" class="w-full pl-10 pr-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  </div>
+                </label>
+              </div>
+
+              <div class="flex flex-col gap-2">
+                <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Type de mission</span>
+                <div class="flex flex-wrap gap-gutter-sm">
+                  <button type="button" aria-pressed="true" class="mission-chip px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change">
+                    <span data-design-text-token="label-sm">Application Full-Stack</span>
+                  </button>
+                  <button type="button" aria-pressed="false" class="mission-chip px-3.5 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                    <span data-design-text-token="label-sm">API Spring Boot / Node</span>
+                  </button>
+                  <button type="button" aria-pressed="false" class="mission-chip px-3.5 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                    <span data-design-text-token="label-sm">Prototype Figma &amp; UI</span>
+                  </button>
+                </div>
+              </div>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Votre besoin en quelques lignes</span>
+                <textarea rows="4" required placeholder="Objectif du projet, délais souhaités ou stack existante..." class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+              </label>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Réponse sous 48 h ouvrées</span>
+                <!-- COMPONENT: button-primary -->
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                  <span data-design-text-token="label-lg">Envoyer le briefing</span>
+                </button>
+              </div>
+              <p id="brief-confirmation" class="hidden p-3 rounded bg-light-secondary-container text-light-on-secondary-container font-body text-body-md" role="status">
+                Merci ! Votre briefing est prêt — Abdoulaye vous répondra sous 48 h ouvrées.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-6xl mx-auto px-gutter-xl py-6 flex flex-wrap items-center justify-between gap-gutter-md">
+        <span class="font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">© 2026 Abdoulaye Mangane · Développeur Full-Stack</span>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="https://www.linkedin.com/in/laye-mangane" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-light-on-surface hover:text-light-primary" data-design-text-token="label-sm">LinkedIn</a>
+          <a href="mailto:abmangane12@gmail.com" class="font-label text-label-sm text-light-on-surface hover:text-light-primary" data-design-text-token="label-sm">E-mail</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var filterButtons = document.querySelectorAll('.filter-chip');
+      var cards = document.querySelectorAll('.project-card');
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          filterButtons.forEach(function (b) {
+            b.setAttribute('aria-pressed', 'false');
+            b.className = 'filter-chip inline-flex items-center px-3.5 py-1.5 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm hover:border-light-primary transition-colors duration-state-change ease-state-change';
+          });
+          btn.setAttribute('aria-pressed', 'true');
+          btn.className = 'filter-chip inline-flex items-center px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change';
+
+          cards.forEach(function (card) {
+            var cats = card.getAttribute('data-category') || '';
+            if (filter === 'all' || cats.indexOf(filter) !== -1) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      var missionChips = document.querySelectorAll('.mission-chip');
+      missionChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          missionChips.forEach(function (c) {
+            c.setAttribute('aria-pressed', 'false');
+            c.className = 'mission-chip px-3.5 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm hover:border-light-primary transition-colors duration-state-change ease-state-change';
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.className = 'mission-chip px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change';
+        });
+      });
+
+      var form = document.getElementById('brief-form');
+      var confirmation = document.getElementById('brief-confirmation');
+      if (form && confirmation) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          confirmation.classList.remove('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

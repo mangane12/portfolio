@@ -1,0 +1,412 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abdoulaye Mangane — Portfolio Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3b2a7d0a57d8800d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#973319',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B84A2E',
+        'light-on-primary-container': '#FFECE8',
+        'light-secondary': '#2D6953',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B1F0D4',
+        'light-on-secondary-container': '#336F59',
+        'light-tertiary': '#005E6E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00788D',
+        'light-on-tertiary-container': '#D8F6FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F6',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FBF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#EAE8E5',
+        'light-surface-container-highest': '#E4E2DF',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#FBDCD4',
+        'light-on-surface-variant': '#57423D',
+        'light-outline': '#8B716B',
+        'light-outline-variant': '#DEC0B9',
+        'light-inverse-surface': '#30312F',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#FFB4A2',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB4A2',
+        'dark-on-primary': '#611200',
+        'dark-primary-container': '#B84A2E',
+        'dark-on-primary-container': '#FFECE8',
+        'dark-secondary': '#96D3B8',
+        'dark-on-secondary': '#003828',
+        'dark-secondary-container': '#0F513C',
+        'dark-on-secondary-container': '#85C2A7',
+        'dark-tertiary': '#7CD3EA',
+        'dark-on-tertiary': '#003640',
+        'dark-tertiary-container': '#00788D',
+        'dark-on-tertiary-container': '#D8F6FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DF',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393938',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DF',
+        'dark-surface-variant': '#57423D',
+        'dark-on-surface-variant': '#DEC0B9',
+        'dark-outline': '#A68B84',
+        'dark-outline-variant': '#57423D',
+        'dark-inverse-surface': '#E4E2DF',
+        'dark-inverse-on-surface': '#30312F',
+        'dark-inverse-primary': '#A43C21',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bricolage Grotesque"', 'sans-serif'],
+        'headline': ['"Bricolage Grotesque"', 'sans-serif'],
+        'title': ['"Bricolage Grotesque"', 'sans-serif'],
+        'body': ['"Work Sans"', 'sans-serif'],
+        'label': ['"JetBrains Mono"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Work+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Mobile Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="px-5 py-3.5 flex items-center justify-between gap-3">
+        <a href="#top" class="flex flex-col">
+          <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Abdoulaye Mangane</span>
+          <span class="font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Full-Stack · Dakar</span>
+        </a>
+
+        <!-- COMPONENT: button-icon -->
+        <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Ouvrir le menu" class="inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Mobile Drawer Nav -->
+      <nav id="mobile-nav" aria-label="Navigation mobile" class="hidden px-5 pb-4 pt-2 border-t border-light-outline-variant bg-light-surface-container-low flex flex-col gap-3">
+        <a href="#projets" class="font-body text-label-lg text-light-on-surface py-1" data-design-text-token="label-lg">Projets</a>
+        <a href="#services" class="font-body text-label-lg text-light-on-surface py-1" data-design-text-token="label-lg">Services freelance</a>
+        <a href="#parcours" class="font-body text-label-lg text-light-on-surface py-1" data-design-text-token="label-lg">Parcours &amp; Formations</a>
+        <a href="#contact" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-lg" data-design-text-token="label-lg">Démarrer un projet</a>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1">
+      <!-- Hero Mobile -->
+      <section class="px-5 py-section-sm border-b border-light-outline-variant">
+        <div class="flex flex-col items-center text-center gap-gutter-md">
+          <!-- COMPONENT: chip-status -->
+          <span data-component-id="chip-status" data-component-type="chip" data-component-variant="assist" class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+            <span class="w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+            <span data-design-text-token="label-sm">Disponible freelance</span>
+          </span>
+
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface text-balance">Des applications web fiables, de l&#39;API à l&#39;interface.</h1>
+
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Développeur Full-Stack Spring Boot, Next.js &amp; Angular. Deux ans d&#39;expérience produit au Groupe Sonatel, de la maquette Figma au déploiement Docker.</p>
+
+          <div class="w-full flex flex-col gap-gutter-sm pt-2">
+            <!-- COMPONENT: button-with-icon -->
+            <a href="#contact" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-light-primary text-light-on-primary font-body text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+              <span data-design-text-token="label-lg">Démarrer un projet</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#projets" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg">
+              <span data-design-text-token="label-lg">Explorer les projets</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projets Mobile -->
+      <section id="projets" class="px-5 py-section-sm border-b border-light-outline-variant">
+        <div class="flex flex-col gap-gutter-md mb-gutter-lg">
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Réalisations choisies</h2>
+          <div class="flex flex-wrap gap-2" role="group" aria-label="Filtrer les projets">
+            <button type="button" data-filter="all" aria-pressed="true" class="m-filter-chip px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">
+              <span data-design-text-token="label-sm">Tous</span>
+            </button>
+            <button type="button" data-filter="fullstack" aria-pressed="false" class="m-filter-chip px-3 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm">
+              <span data-design-text-token="label-sm">Full-Stack</span>
+            </button>
+            <button type="button" data-filter="api" aria-pressed="false" class="m-filter-chip px-3 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm">
+              <span data-design-text-token="label-sm">API</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <!-- Projet 1: KOORI -->
+          <article data-category="fullstack design" class="m-project-card flex flex-col gap-gutter-md p-5 rounded bg-light-surface-container-lowest border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCmLwGmx48fcIa-vJ-Ei0pqwL48rA6DjpWKJygNCt9_drhEhHVqcO-ShRouZmqYkVhZpUzD7xnQv3PDEnqn0KwXzPBTkG0MSMdb31yCUcMKq4qagYgypZH5uY9N8QL-2QylHTPfBqRZzjkVwNznGr9DBBCJt44NRryCgzxgMeqoUHvyO4X1gvh306KPuti3Nnt0aFuJ7Sz0Iu5STyaLMuISRcau_otPyFTM7AayamCMObyRlKzfZK8YXcfC" alt="Aperçu de la plateforme KOORI" class="w-full h-40 object-cover rounded border border-light-outline-variant" data-stitch-original-src="58d856c42c2cf665===../../images/project_koori_ui.jpg">
+            <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">ILAB SONATEL · 6 MOIS</span>
+            <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Application KOORI</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Maquettage Figma et développement complet sous Node.js, Angular et Docker pour le laboratoire d&#39;innovation.</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2 py-0.5 rounded bg-light-surface-container font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">Node.js</span>
+              <span class="px-2 py-0.5 rounded bg-light-surface-container font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">Angular</span>
+              <span class="px-2 py-0.5 rounded bg-light-surface-container font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">Docker</span>
+            </div>
+            <details class="border-t border-light-outline-variant pt-3">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-label text-label-lg text-light-primary">
+                <span data-design-text-token="label-lg">Détails techniques</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-2 font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">API REST Node.js, interface Angular et déploiement conteneurisé Docker.</p>
+            </details>
+          </article>
+
+          <!-- Projet 2: Sonatel -->
+          <article data-category="fullstack api" class="m-project-card flex flex-col gap-gutter-md p-5 rounded bg-light-surface-container-lowest border border-light-outline-variant">
+            <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">GROUPE SONATEL · 2 ANS</span>
+            <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Applications Web &amp; Microservices</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Développement et maintenance d&#39;applications web sous Spring Boot et Next.js en méthodologie Agile/Scrum.</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2 py-0.5 rounded bg-light-surface-container font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">Spring Boot</span>
+              <span class="px-2 py-0.5 rounded bg-light-surface-container font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">Next.js</span>
+              <span class="px-2 py-0.5 rounded bg-light-surface-container font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">CI/CD</span>
+            </div>
+          </article>
+
+          <!-- Projet 3: Ridwan -->
+          <article data-category="fullstack api" class="m-project-card flex flex-col gap-gutter-md p-5 rounded bg-light-surface-container-lowest border border-light-outline-variant">
+            <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">RIDWAN GROUPE · 3 MOIS</span>
+            <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Gestion d&#39;IPM</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Design Figma et application de gestion d&#39;assurance maladie sous Java Spring Boot et Angular.</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2 py-0.5 rounded bg-light-surface-container font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">Spring Boot</span>
+              <span class="px-2 py-0.5 rounded bg-light-surface-container font-mono text-label-sm text-light-on-surface" data-design-text-token="label-sm">Angular</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Services Mobile -->
+      <section id="services" class="px-5 py-section-sm border-b border-light-outline-variant">
+        <div class="flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Offre freelance</h2>
+          <div class="flex flex-col gap-gutter-md">
+            <article class="p-5 rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Application Web &amp; MVP</h3>
+                <span class="font-mono text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">3–6 sem.</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">Du prototype Figma à l&#39;application Next.js ou Angular connectée à une API Spring Boot.</p>
+            </article>
+            <article class="p-5 rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Backend, API &amp; Docker</h3>
+                <span class="font-mono text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">2–4 sem.</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Microservices Spring Boot ou Node.js, tests unitaires et pipeline GitHub Actions.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Parcours Mobile -->
+      <section id="parcours" class="px-5 py-section-sm border-b border-light-outline-variant">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-md p-4 rounded bg-light-surface-container-low border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUe-8oFTOISyYzdscwN0tkqG_dGSzhwAF4XRyLHFr-ZYMX1mLGmvd9ZNhopm_zuYDVgLZ0iZl8HQGFFV7zAcwHa-zOv_NtjdcrwMOCwIp4myRVAskyc5cS2jDOR-HK6OD2EII63QlsmE3oj837jhss8Rcc0OugtNnbhQPS33gCjklWLycg_7bX38ATPaavpODW9WrZseZcVt0g2S8RHdhrzW12AjAAuzD7gHn035Pyhk2_2ZIahuu54P0qgQ" alt="Portrait d&#39;Abdoulaye Mangane" class="w-16 h-16 object-cover rounded border border-light-outline-variant shrink-0" data-stitch-original-src="3fe6fd648efd8a5e===../../images/developer_portrait.jpg">
+            <div class="flex flex-col">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Abdoulaye Mangane</span>
+              <span class="font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Sonatel · UN-CHK · UCAD</span>
+            </div>
+          </div>
+          <div class="flex flex-col divide-y divide-light-outline-variant border-y border-light-outline-variant">
+            <div class="py-3 flex items-baseline justify-between gap-2">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Full-Stack · Groupe Sonatel</span>
+              <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">2023–2025</span>
+            </div>
+            <div class="py-3 flex items-baseline justify-between gap-2">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Full-Stack · Ridwan Groupe</span>
+              <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">2023</span>
+            </div>
+            <div class="py-3 flex items-baseline justify-between gap-2">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Full-Stack · Sonatel ILAB</span>
+              <span class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">2022–2023</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Mobile -->
+      <section id="contact" class="px-5 py-section-sm">
+        <div class="flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">Démarrer un projet</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Réponse garantie sous 48 h ouvrées.</p>
+
+          <form id="mobile-brief-form" class="flex flex-col gap-gutter-md p-5 rounded bg-light-surface-container-lowest border border-light-outline-variant">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Nom ou entreprise</span>
+              <input type="text" required placeholder="Ex. : Studio Teranga" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">E-mail professionnel</span>
+              <input type="email" required placeholder="nom@entreprise.com" inputmode="email" class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Votre besoin</span>
+              <textarea rows="3" required placeholder="Objectif du projet ou délais..." class="w-full px-3.5 py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+            </label>
+            <button type="submit" class="w-full px-5 py-3 rounded bg-light-primary text-light-on-primary font-body text-label-lg">
+              <span data-design-text-token="label-lg">Envoyer le briefing</span>
+            </button>
+            <p id="mobile-brief-confirmation" class="hidden p-3 rounded bg-light-secondary-container text-light-on-secondary-container font-body text-body-md" role="status">
+              Merci ! Votre briefing est prêt.
+            </p>
+          </form>
+
+          <div class="flex flex-col gap-2 pt-2">
+            <a href="mailto:abmangane12@gmail.com" class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md">abmangane12@gmail.com</a>
+            <a href="tel:+221770416944" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">+221 77 041 69 44</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="px-5 py-5 border-t border-light-outline-variant bg-light-surface-container-low flex items-center justify-between">
+      <span class="font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">© 2026 Abdoulaye Mangane</span>
+      <a href="https://www.linkedin.com/in/laye-mangane" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">LinkedIn</a>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var menuBtn = document.getElementById('mobile-menu-btn');
+      var nav = document.getElementById('mobile-nav');
+      if (menuBtn && nav) {
+        menuBtn.addEventListener('click', function () {
+          var open = !nav.classList.contains('hidden');
+          if (open) {
+            nav.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          } else {
+            nav.classList.remove('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+          }
+        });
+      }
+
+      var filterButtons = document.querySelectorAll('.m-filter-chip');
+      var cards = document.querySelectorAll('.m-project-card');
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          filterButtons.forEach(function (b) {
+            b.setAttribute('aria-pressed', 'false');
+            b.className = 'm-filter-chip px-3 py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm';
+          });
+          btn.setAttribute('aria-pressed', 'true');
+          btn.className = 'm-filter-chip px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm';
+
+          cards.forEach(function (card) {
+            var cats = card.getAttribute('data-category') || '';
+            if (filter === 'all' || cats.indexOf(filter) !== -1) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      var form = document.getElementById('mobile-brief-form');
+      var confirmation = document.getElementById('mobile-brief-confirmation');
+      if (form && confirmation) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          confirmation.classList.remove('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
